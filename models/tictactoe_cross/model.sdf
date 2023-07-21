@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<sdf version='1.4'>
+  <model name="tictactoe_cross">
+      <static>1</static>
+      <link name='link'>
+        
+        <visual name='visual'>
+          <geometry>
+            <mesh>
+              <uri>model://tictactoe_cross/meshes/tictactoe_cross.dae</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+
+        </visual>
+        
+      </link>
+  </model>
+</sdf>

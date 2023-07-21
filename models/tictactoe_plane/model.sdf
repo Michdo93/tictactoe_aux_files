@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<sdf version='1.4'>
+  <model name="tictactoe_plane">
+      <static>1</static>
+      <link name='link'>
+        
+        <visual name='visual'>
+          <geometry>
+            <mesh>
+              <uri>model://tictactoe_plane/meshes/tictactoe_plane.dae</uri>
+              <scale>1 1 1</scale>
+            </mesh>
+          </geometry>
+
+        </visual>
+        
+      </link>
+  </model>
+</sdf>

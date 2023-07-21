@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<sdf version='1.4'>
+  <model name="tictactoe_qr">
+      <static>1</static>
+      <link name='link'>
+        
+        <visual name='visual'>
+          <geometry>
+            <mesh>
+              <uri>model://tictactoe_qr/meshes/tictactoe_qr.dae</uri>
+              <scale>2 2 1</scale>
+            </mesh>
+          </geometry>
+
+        </visual>
+        
+      </link>
+  </model>
+</sdf>
