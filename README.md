@@ -1,1 +1,1 @@
-# The tictactoe_meshes repository
+# The tictactoe_aux_files repository
