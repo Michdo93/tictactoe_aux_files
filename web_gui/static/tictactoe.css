@@ -1,0 +1,406 @@
+/* Robot Model */
+
+
+.model-viz {
+  width: 85vw;
+  height: 300;
+}
+
+.model-viz h1 {
+  margin: auto;
+  display: block;
+}
+
+.card {
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  max-height: 360px;
+}
+
+.moves-area {
+  background-color: #b68834;
+}
+
+.moves-title h1 {
+  margin-bottom: 20px;
+  margin-top: 75px;
+  color: white;
+}
+
+.camera-suggested-moves .card {
+  max-height: fit-content;
+  max-width: 700px;
+  background-color: white;
+  border-radius: 15px;
+  margin-top: -50px;
+
+}
+
+.camera-suggested-moves .card img {
+  width: auto;
+  border-radius: 15px;
+}
+
+.camera-suggested-moves .card-body {
+  margin-top: 10%;
+  margin-right: 15px;
+  height: 100%;
+  margin-left: 0%;
+}
+
+.suggested-moves-bar {
+  max-width: 270px;
+  background-color: #a7ffaa;
+  border-radius: 0px 0px 15px 0px;
+}
+
+.suggested-moves-bar p {
+  margin-left: 0%;
+  font-weight: 700;
+  color: black;
+  margin-top: 2.5vh;
+}
+
+.model-area {
+  background: url(img/menu-bg.jpg.webp) center;
+  background-size: cover;
+}
+
+.scroll {
+  height: 270px;
+  width: 100%;
+  overflow: auto;
+}
+
+/* New TicTacToe Suggested Moves */
+.suggested-moves-container {
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    grid-template-rows: 33% 33% 33%;
+    max-width: 300px;
+}
+
+.tile {
+    border: 3px solid #777777;
+    min-width: 100px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.playerX {
+    color: #09C372;
+}
+
+.playerO {
+    color: #f54e4e;
+}
+
+.contain-suggested {
+  display: flex;
+}
+
+.column-suggested {
+  flex: 1;
+  padding: 10px;
+  max-height: 4000px;
+  height: 100%;
+  margin-left: 30px;
+  
+}
+
+.column-suggested-img{
+  flex: 1;
+  padding: 10px;
+  padding-top: 0px;
+  max-height: 420px;
+  margin-right: 30px;
+}
+
+/* board updated */
+
+.img-fluid {
+  min-width: max-content;
+  min-height: 455px;
+}
+
+@media (max-width: 767px) {
+  .img-fluid {
+    min-width: 200px;
+    min-height: max-content;
+  }
+}
+
+@media screen and (orientation:portrait) and (max-width: 767px) {
+  .img-fluid {
+    min-width: 200px;
+    min-height: max-content;
+  }
+}
+
+@media only screen 
+  and (min-device-width: 768px) 
+  and (max-device-width: 1024px) {
+    .img-fluid {
+      min-width: 315px;
+      min-height:max-content;
+    }
+
+    .column-suggested-img {
+      display: inline-block;
+    }
+
+}
+
+@media (max-width: 280px) {
+  .img-fluid {
+    min-width: 100px;
+    min-height: max-content;
+  }
+}
+
+
+@media (max-width: 767px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  .model-title {
+    margin-bottom: 5%;
+  }
+
+  .model-title h3 {
+    margin-top: -75px;
+  }
+
+  .qr-model-container img {
+    margin: auto;
+    display: block;
+    align-items: center;
+    align-content: center;
+    max-width: 100%;
+  }
+
+  .model-viz h1 {
+    max-width: 300px;
+    margin: auto;
+    display: block;
+  }
+
+  #div3DViewer {
+    width: 85vw;
+    height: 300;
+    margin: auto;
+    display: block;
+    justify-content: center;
+    position: relative;
+  }
+
+  .moves-title h1 {
+    margin-bottom: 5%;
+    margin-top: 5%;
+    color: white;
+  }
+
+  .suggested-moves-area {
+    
+    display: block;
+    align-items: center;
+    align-content: center;
+    max-width: 50%;
+    padding: 0px;
+    
+  }
+
+  .contain-suggested {
+    margin: auto;
+    display: block;
+    align-items: center;
+    align-content: center;
+    max-width: 100%;
+  }
+
+  .column-suggested-img {
+    margin: auto;
+    display: block;
+    align-items: center;
+    align-content: center;
+    max-width: 100%;
+    padding: 0px;
+    margin-bottom: 70px;
+  }
+
+  .column-suggested {
+    margin: auto;
+    display: block;
+    align-items: center;
+    align-content: center;
+    max-width: 100%;
+    padding: 0px;
+    margin-top: 70px;
+  }
+
+  .tile {
+    min-width: 70px;
+  }
+
+  .camera-suggested-moves .card img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 10px;
+  }
+
+  .camera-suggested-moves {
+    padding: 0px;
+    margin: 0px;
+  }
+}
+
+@media screen and (orientation:portrait) and (max-width: 767px){
+  .card {
+    margin: 0 auto;
+    margin-top: 20px;
+    padding: 20px;
+    width: 75%;
+    max-height: 720px;
+  }
+
+  .card img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    align-items: center;
+  }
+
+  .card p {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .camera-suggested-moves .card img {
+    border-radius: 15px;
+  }
+
+  .suggested-moves-bar {
+    border-bottom-left-radius: 15px;
+  }
+
+  .suggested-moves-bar p {
+    justify-content: center;
+    text-align: center;
+    padding: 0px;
+  }
+
+  .scroll {
+    height: 150px;
+    width: 100%;
+    overflow-y: auto;
+    position: sticky;
+  }
+
+  .scroll p {
+    margin-left: 0px;
+  }
+
+  .suggested-moves-area {
+    margin: auto;
+    display: block;
+    align-items: center;
+    align-content: center;
+    max-width: 100%;
+    max-width: 550px;
+  }
+
+  .camera-suggested-moves {
+    padding: 0px;
+    margin: 0px;
+  }
+}
+
+@media only screen 
+  and (min-device-width: 768px) 
+  and (max-device-width: 1024px) {
+    /* Custom styles for tablets in landscape orientation */
+    .scroll {
+      width: 100%;
+      overflow-y: auto;
+      position: sticky;
+
+      margin-bottom: -30px;
+    }
+
+     h1 {
+      font-size: 30px;
+    }
+
+    h2 {
+      font-size: 24px;
+    }
+
+    h3 {
+      font-size: 18px;
+    }
+
+    .model-title {
+      margin-bottom: 5%;
+    }
+
+    .model-title h3 {
+      margin-top: -75px;
+    }
+
+    .qr-model-container img {
+      margin: auto;
+      display: block;
+      align-items: center;
+      align-content: center;
+    }
+
+    .column-suggested {
+      flex: 1;
+      padding: 10px;
+      max-height: 4000px;
+      height: 100%;
+      margin-left: 20px;
+    }
+    
+    .column-suggested-img{
+      flex: 1;
+      padding: 10px;
+      padding-top: 0px;
+      max-height: 420px;
+      margin-right: 20px;
+    }
+
+}
+
+@media (max-width: 280px) {
+
+  .tile {
+    min-width: 57px;
+  }
+
+  .model-viz h1 {
+    max-width: 200px;
+    margin: auto;
+    display: block;
+  }
+  
+}
